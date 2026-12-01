@@ -1,0 +1,43 @@
+{
+ "symbol": "NVDA",
+ "roots": [
+  "NVDA"
+ ],
+ "start": "2026-01-02",
+ "end": "2026-11-27",
+ "horizon_calendar_days": 12,
+ "seconds_between_calls": 2.0,
+ "data_dir": "data/occ",
+ "events_files": [
+  "events/NVDA.csv",
+  "events/NVDA_scheduled.csv",
+  "events/macro_2026.csv"
+ ],
+ "analysis": {
+  "account": "C",
+  "pre_window": 3,
+  "exp_window_tdays": 4,
+  "baseline_days": 40,
+  "min_baseline_days": 15,
+  "flag_ratio": 2.0,
+  "alpha": 0.05,
+  "exclusion_windows": {
+   "earnings": [
+    -3,
+    1
+   ],
+   "macro": [
+    0,
+    0
+   ],
+   "scheduled_presidential": [
+    -2,
+    1
+   ]
+  },
+  "event_quarantine": [
+   -3,
+   1
+  ]
+ }
+}

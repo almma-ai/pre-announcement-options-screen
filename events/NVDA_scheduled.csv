@@ -1,0 +1,6 @@
+date,kind,time_et,title,source,confidence,notes
+2026-02-25,earnings,after-close,NVDA Q4 FY2026 earnings,https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Sets-Conference-Call-for-Fourth-Quarter-Financial-Results/default.aspx,high,
+2026-05-20,earnings,after-close,NVDA Q1 FY2027 earnings,https://finance.yahoo.com/sectors/technology/articles/nvidia-wins-america-loses-163742299.html,medium,Date taken from press coverage; confirm on investor.nvidia.com.
+2026-08-26,earnings,after-close,NVDA Q2 FY2027 earnings,https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-second-quarter-financial-results-6927195,high,
+2026-11-17,earnings,after-close,NVDA Q3 FY2027 earnings; chair says board will not reinstate Huang,https://www.winzheng.com/en/article/jensen-huang-resigns-nvidia-timeline,medium,Confirm release time on investor.nvidia.com.
+2026-11-18,scheduled_presidential,all-day,Trump arrives in Shenzhen for APEC; meets Xi (Nov 18-19),https://aljazeera.com/economy/2026/11/18/as-trump-arrives-in-china-low-expectations-for-breakthroughs-in-rivalry,high,Announced in advance; treated as scheduled.

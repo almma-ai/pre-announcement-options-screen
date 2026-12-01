@@ -1,0 +1,62 @@
+{
+  "ticker": "NVDA",
+  "start": "2026-05-01",
+  "end": "2026-11-23",
+  "data_dir": "data/NVDA",
+  "base_url": "https://api.massive.com",
+  "calls_per_minute": 4.8,
+
+  "selection": {
+    "dte_max": 5,
+    "otm_select_min": 0.0,
+    "otm_select_max": 0.35,
+    "strike_step": 0,
+    "event_priority_days": 8
+  },
+
+  "events_files": [
+    "events/NVDA.csv",
+    "events/NVDA_scheduled.csv",
+    "events/macro_2026.csv"
+  ],
+
+  "analysis": {
+    "dte_min": 1,
+    "dte_max": 5,
+    "otm_min": 0.03,
+    "otm_max": 0.30,
+    "max_price": 1.00,
+    "otm_bins": [0.03, 0.08, 0.15, 0.22, 0.30],
+    "baseline_days": 40,
+    "min_baseline_days": 15,
+    "extreme_quantile": 0.99,
+    "extreme_multiple": 2.0,
+    "min_cell_obs": 20,
+    "min_contract_premium": 20000,
+    "signal_ratio": 3.0,
+    "quiet_stock_z": 2.0,
+    "pre_window": 3,
+    "exclusion_windows": {
+      "earnings": [-3, 1],
+      "macro": [0, 0],
+      "scheduled_presidential": [-2, 1]
+    },
+    "event_quarantine": [-3, 1],
+    "swing_min_premium": 10000,
+    "top_n": 25
+  },
+
+  "backtest": {
+    "spread_penalty": 0.15,
+    "tick": 0.01,
+    "take_profit_multiple": 3.0,
+    "stake": 1000,
+    "split_date": "2026-09-01",
+    "grid_signal_ratio": [2, 3, 5, 8],
+    "grid_quiet_z": [1.5, 2.0, 3.0],
+    "min_train_trades": 5,
+    "min_cases": 20,
+    "min_lift": 2.0,
+    "max_p": 0.05
+  }
+}
